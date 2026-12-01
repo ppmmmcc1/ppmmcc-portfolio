@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="4bf6eea5-e46d-4993-bb5a-0c5403af5fff"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phillip Castro | NCAS Student Challenge Career Portfolio</title>
+    <meta name="description" content="Phillip Castro: NCAS Student Challenge 2026–27 Career Portfolio. Engineering Science student building robots for a permanent Moon base.">
+    <meta property="og:title" content="Phillip Castro | NCAS Student Challenge Career Portfolio">
+    <meta property="og:url" content="https://ppmmcc.dev/ncas">
+    <link rel="canonical" href="https://ppmmcc.dev/ncas">
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="/css/style.css">
+    <style>
+        /* ---------- NCAS portfolio page (scoped; uses site tokens from style.css) ---------- */
+        .ncas-wrap {
+            max-width: 860px;
+            margin: 0 auto;
+            padding: clamp(2rem, 6vw, 4rem) var(--gutter) var(--s10);
+        }
+        @media (max-width: 600px) { .ncas-wrap { padding-left: 16px; padding-right: 16px; } }
+
+        .ncas { color: var(--ink); overflow-wrap: break-word; }
+        .ncas p { margin: 0 0 0.75rem; }
+        .ncas ul, .ncas ol { margin: 0 0 0.75rem; padding-left: 1.35rem; }
+        .ncas li { margin: 0.2rem 0; }
+        .ncas strong { font-weight: 700; }
+        .ncas a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; text-decoration-thickness: 1px; }
+        .ncas a:hover { color: var(--accent-dim); }
+        .ncas sup { font-size: 0.72em; line-height: 0; }
+        .ncas sup a { text-decoration: none; font-weight: 700; font-family: var(--font-mono); padding: 0 1px; }
+
+        /* Header */
+        .ncas-head { border-bottom: 2px solid var(--ink); padding-bottom: var(--s5); margin-bottom: var(--s5); }
+        .ncas-head h1 {
+            font-family: var(--font-display); font-weight: 800;
+            font-size: clamp(2.2rem, 7vw, 3.4rem); line-height: 1; letter-spacing: -0.03em; margin: 0 0 0.6rem;
+        }
+        .ncas-head .sub { font-size: 1.08rem; color: var(--ink-soft); margin: 0 0 0.35rem; }
+        .ncas-head .contact {
+            font-family: var(--font-mono); font-size: 0.74rem; letter-spacing: 0.06em;
+            text-transform: uppercase; color: var(--muted); margin: 0;
+        }
+
+        /* Mission callout */
+        .ncas-mission {
+            background: var(--lab); color: var(--on-lab);
+            border-left: 4px solid var(--accent);
+            padding: 1.1rem 1.4rem; margin: 0 0 var(--s4);
+            border-radius: var(--radius);
+        }
+        .ncas-mission .k {
+            display: block; font-family: var(--font-mono); font-size: 0.66rem;
+            letter-spacing: 0.2em; text-transform: uppercase; color: #ff6b7f; margin: 0 0 0.35rem;
+        }
+        .ncas-mission p {
+            font-family: var(--font-display); font-weight: 600;
+            font-size: clamp(1.05rem, 2.6vw, 1.3rem); line-height: 1.35; margin: 0; letter-spacing: -0.01em;
+        }
+
+        /* Section headings */
+        .ncas h2 {
+            font-family: var(--font-display); font-weight: 700;
+            font-size: clamp(1.4rem, 3.6vw, 1.75rem); letter-spacing: -0.02em; line-height: 1.15;
+            margin: var(--s8) 0 var(--s4); padding-bottom: 0.5rem;
+            border-bottom: 1px solid var(--hairline);
+            display: flex; align-items: baseline; gap: 0.7rem;
+        }
+        .ncas h2 .n { font-family: var(--font-mono); font-size: 0.72rem; font-weight: 500; letter-spacing: 0.1em; color: var(--accent); }
+        .ncas h3 {
+            font-family: var(--font-display); font-weight: 700; font-size: 1.15rem;
+            letter-spacing: -0.01em; margin: 0 0 0.5rem;
+        }
+        .ncas .label {
+            font-family: var(--font-mono); font-size: 0.68rem; font-weight: 600;
+            letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted);
+            margin: 0.9rem 0 0.25rem;
+        }
+        .ncas .label.nasa { color: var(--accent); }
+
+        /* NASA area tags */
+        .ncas .ncas-tags { display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0.4rem 0 0; padding: 0; list-style: none; }
+        .ncas .ncas-tag {
+            display: inline-flex; align-items: center; gap: 0.4rem;
+            font-family: var(--font-mono); font-size: 0.64rem; font-weight: 600;
+            letter-spacing: 0.08em; text-transform: uppercase; line-height: 1.3;
+            color: var(--accent-dim); background: #fbeaec; border: 1px solid #efb9c1;
+            padding: 0.22rem 0.5rem; border-radius: var(--radius);
+        }
+        .ncas-tag::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); flex: none; }
+        .ncas-key {
+            font-family: var(--font-mono); font-size: 0.66rem; letter-spacing: 0.12em;
+            text-transform: uppercase; color: var(--muted); margin: -0.4rem 0 0.9rem;
+            display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap;
+        }
+        .ncas-key .ncas-tag { font-size: 0.6rem; }
+
+        /* Skills list */
+        .ncas .ncas-skills { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--hairline); }
+        .ncas-skills > li {
+            margin: 0; padding: 0.75rem 0 0.8rem 0.9rem;
+            border-bottom: 1px solid var(--hairline);
+            border-left: 3px solid var(--accent);
+            background: linear-gradient(to right, rgba(200,16,46,0.035), transparent 60%);
+        }
+
+        /* Experience cards */
+        .ncas-card {
+            background: #fff; border: 1px solid var(--hairline); border-radius: var(--radius);
+            padding: 1.1rem 1.35rem 0.6rem; margin: 0 0 var(--s4);
+        }
+        .ncas .ncas-card .ncas-tags { margin: 0 0 0.2rem; }
+
+        /* Pathway list */
+        .ncas .ncas-path { list-style: none; padding: 0; }
+        .ncas-path li { padding: 0.45rem 0 0.45rem 0.9rem; border-left: 2px solid var(--hairline); margin: 0; }
+        .ncas-path li strong { font-family: var(--font-mono); font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); }
+
+        /* Resume */
+        .ncas-resume {
+            background: #fff; border: 1px solid var(--hairline); border-radius: var(--radius);
+            padding: 1.4rem 1.6rem; margin-top: var(--s8); font-size: 0.92rem; line-height: 1.45;
+        }
+        .ncas-resume h2 { margin-top: 0; }
+        .ncas-resume h3 {
+            font-family: var(--font-mono); font-size: 0.74rem; font-weight: 600; letter-spacing: 0.16em;
+            text-transform: uppercase; color: var(--accent); margin: 1rem 0 0.3rem;
+            padding-bottom: 0.2rem; border-bottom: 1px solid var(--hairline);
+        }
+        .ncas-resume .row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 12px; font-weight: 700; }
+        .ncas-resume .row span:last-child { font-weight: 400; color: var(--muted); white-space: nowrap; }
+        .ncas-resume ul { margin: 0.15rem 0 0.45rem; }
+        .ncas-resume li { margin: 0.1rem 0; }
+
+        /* References */
+        .ncas-refs li { font-size: 0.9rem; overflow-wrap: anywhere; margin: 0.35rem 0; }
+        .ncas-refs li:target { background: #fbeaec; }
+        .ncas .note {
+            font-size: 0.85rem; color: var(--ink-soft); margin-top: var(--s5);
+            padding: 0.8rem 1rem; border: 1px dashed var(--hairline); border-radius: var(--radius);
+        }
+
+        /* ---------- Print / Save as PDF ---------- */
+        @page { size: Letter; margin: 0.55in 0.6in; }
+        @media print {
+            .skip-link, .site-header, .site-footer, .menu-toggle, .scroll-cue,
+            .cursor-dot, .cursor-ring { display: none !important; }
+            *, *::before, *::after { animation: none !important; transition: none !important; }
+            html, body { background: #fff !important; background-image: none !important; }
+            body { font-size: 10.5pt; line-height: 1.45; color: #000; }
+            .page { padding-top: 0; }
+            .ncas-wrap { max-width: none; padding: 0; }
+            .ncas { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+            .ncas a { color: inherit; }
+            .ncas sup { font-size: 8pt; }
+            .ncas sup a { color: var(--accent); }
+            .ncas h2 { margin: 18pt 0 8pt; font-size: 16pt; break-after: avoid; page-break-after: avoid; }
+            .ncas h3 { font-size: 12pt; break-after: avoid; }
+            .ncas .label { break-after: avoid; }
+            .ncas-head h1 { font-size: 28pt; }
+            .ncas-mission { background: #fff; color: #000; border: 1px solid #ccc; border-left: 4px solid var(--accent); }
+            .ncas-mission .k { color: var(--accent); }
+            .ncas-card, .ncas-skills > li, .ncas-path li, .ncas-refs li { break-inside: avoid; page-break-inside: avoid; }
+            .ncas-card { border-color: #ccc; }
+            .ncas-skills > li { padding-top: 5pt; padding-bottom: 5pt; }
+
+            .ncas-resume {
+                break-before: page; page-break-before: always; break-inside: avoid; page-break-inside: avoid;
+                border: none; padding: 0; margin: 0; font-size: 9.8pt; line-height: 1.38;
+            }
+            .ncas-resume h2 { margin-top: 0; }
+            .ncas-resume h3 { font-size: 8.5pt; margin: 9pt 0 3pt; }
+
+            .ncas-refs-section { break-before: page; page-break-before: always; }
+            .ncas-refs-section h2 { margin-top: 0; }
+            .ncas-refs li { font-size: 9.5pt; }
+            .ncas-refs a { text-decoration: none; }
+            .ncas .note { border-color: #bbb; }
+        }
+    </style>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="top">
+        <div class="container">
+            <a href="index.html" class="site-mark" aria-label="Phillip Castro — home">
+                <span class="mark-name">PC</span>
+            </a>
+            <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="primary-nav">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="site-nav" id="primary-nav" aria-label="Primary">
+                <a href="projects.html"><span class="nav-idx">01</span>Projects</a>
+                <a href="concepts.html"><span class="nav-idx">02</span>Concepts</a>
+                <a href="about.html"><span class="nav-idx">03</span>About</a>
+                <a href="vision.html"><span class="nav-idx">04</span>Vision</a>
+                <a href="contact.html"><span class="nav-idx">05</span>Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page" id="main">
+    <div class="ncas-wrap ncas">
+
+<header class="ncas-head">
+  <h1>Phillip Castro</h1>
+  <p class="sub">Engineering Science, MassBay Community College &middot; Future Robotics Engineer &amp; Founder</p>
+  <p class="contact">NCAS Student Challenge 2026&ndash;27 Career Portfolio &middot; Watertown, MA &middot; <a href="https://ppmmcc.dev">ppmmcc.dev</a></p>
+</header>
+
+<aside class="ncas-mission" aria-label="Mission">
+  <span class="k">Mission</span>
+  <p>Helping push humanity toward a Type I civilization by building the robots that will build our future in space.</p>
+</aside>
+
+<section id="summary">
+<h2><span class="n">01</span>Executive Summary</h2>
+<p>I'm Phillip Castro, an Engineering Science student at MassBay Community College. I'm finishing my associate's in May 2027 and transferring into a mechanical engineering bachelor's. I want to help push humanity toward a Type I civilization, and I think robots are how we get there. Somebody has to build the machines that will build and maintain a permanent base on the Moon<sup><a href="#ref5">5</a></sup>, and I want that to be me.</p>
+<p>I already design, build, and program robots myself. I'm CSWA certified with a perfect score, I did a robotics internship at Neo Cybernetica working on vision calibration and gripper design, and I'm building SCARS, a ROS 2 robotic arm with a custom cycloidal gearbox that runs my 3D printer by itself. In school I've taken Calculus I through III, Statics, Dynamics, and Strength of Materials, and I made Dean's List in Spring 2026.</p>
+<p>I've also run my own businesses since high school and built software like TTRADYY, an AI news ranking platform for traders. Now I'm moving away from projects aimed at quick money and putting everything into things that improve life for everyone.</p>
+<p>The NASA roles I'm aiming for are robotics engineer and mechanical engineer on robotic systems<sup><a href="#ref2">2</a>,<a href="#ref3">3</a></sup>, supporting the Human Spaceflight and Research and Technology Mission Directorates<sup><a href="#ref1">1</a></sup>. Long term, I want to lead robotics programs and start my own robotics company.</p>
+</section>
+
+<section id="skills">
+<h2><span class="n">02</span>Technical Skills</h2>
+<p class="ncas-key">Tag = NASA area supported <span class="ncas-tag" aria-hidden="true">NASA area</span></p>
+<ul class="ncas-skills">
+  <li><strong>CAD and mechanical design:</strong> SolidWorks (CSWA certified, perfect score), Fusion 360. Core skill for NASA mechanical design roles<sup><a href="#ref2">2</a></sup>.
+    <ul class="ncas-tags" aria-label="NASA areas supported"><li class="ncas-tag">Mechanical Design</li></ul></li>
+  <li><strong>Robot software:</strong> ROS 2, MoveIt 2 motion planning, micro-ROS firmware, Gazebo simulation.
+    <ul class="ncas-tags" aria-label="NASA areas supported"><li class="ncas-tag">Robotics Engineering</li></ul></li>
+  <li><strong>Computer vision:</strong> camera calibration and vision for robotic manipulation.
+    <ul class="ncas-tags" aria-label="NASA areas supported"><li class="ncas-tag">Robotics Engineering</li><li class="ncas-tag">Science (rover robotics)</li></ul></li>
+  <li><strong>Drivetrain design:</strong> belt reductions and cycloidal gearboxes, including a custom 29:1 drive.
+    <ul class="ncas-tags" aria-label="NASA areas supported"><li class="ncas-tag">Mechanical Design</li><li class="ncas-tag">Robotics Engineering</li></ul></li>
+  <li><strong>Fabrication:</strong> CNC machining, welding, and prototyping.
+    <ul class="ncas-tags" aria-label="NASA areas supported"><li class="ncas-tag">Engineering Technician</li></ul></li>
+  <li><strong>Electronics:</strong> wiring harnesses, stepper drivers, microcontrollers, and Raspberry Pi systems.
+    <ul class="ncas-tags" aria-label="NASA areas supported"><li class="ncas-tag">Engineering Technician</li></ul></li>
+  <li><strong>Programming:</strong> Python (FastAPI, rclpy) and MATLAB (MN 125 Engineering Computation).
+    <ul class="ncas-tags" aria-label="NASA areas supported"><li class="ncas-tag">Research and Technology</li></ul></li>
+  <li><strong>Engineering mechanics:</strong> Statics, Dynamics, and Strength of Materials (A&minus; in both Dynamics and Strength of Materials).
+    <ul class="ncas-tags" aria-label="NASA areas supported"><li class="ncas-tag">Mechanical Design</li></ul></li>
+  <li><strong>Software and AI products:</strong> built TTRADYY (AI news ranking) and a strategy backtesting platform.
+    <ul class="ncas-tags" aria-label="NASA areas supported"><li class="ncas-tag">Research and Technology</li></ul></li>
+  <li><strong>Leadership and entrepreneurship:</strong> running my own businesses since high school, managing clients and deadlines.
+    <ul class="ncas-tags" aria-label="NASA areas supported"><li class="ncas-tag">Human Spaceflight (Artemis / Moon base)</li></ul></li>
+</ul>
+</section>
+
+<section id="experience">
+<h2><span class="n">03</span>Experiences and Projects</h2>
+
+<div class="ncas-card">
+<h3>1. SCARS Robotic Arm (personal project)</h3>
+<ul class="ncas-tags" aria-label="NASA areas supported"><li class="ncas-tag">Robotics Engineering</li><li class="ncas-tag">Human Spaceflight (Artemis / Moon base)</li></ul>
+<p class="label">What I did</p>
+<p>I designed and built SCARS, a robotic arm with a lead screw elevator, a belt-driven base, and a 29:1 cycloidal gearbox I designed for one of the joints. I started on Klipper firmware, then rebuilt the whole control system on ROS 2 with micro-ROS, ros2_control, and MoveIt 2 for motion planning. It has a web control panel and a camera at the gripper tip. Its two main jobs are typing on a keyboard and running my 3D printer by itself: opening the door, checking the part, and pulling it out.</p>
+<p class="label nasa">NASA alignment</p>
+<p>NASA's rover arms deal with the same problems I'm solving here: gearing, kinematics, and reliable control under load<sup><a href="#ref6">6</a></sup>. Building every layer myself, from the gearbox to the motion planner, is the kind of systems thinking a robotics engineer needs<sup><a href="#ref2">2</a></sup>. I designed in a hardware and software emergency stop from the start because safety can't be an afterthought. A robot that makes and inspects parts on its own is a small version of the autonomous building a Moon base will need<sup><a href="#ref5">5</a></sup>.</p>
+</div>
+
+<div class="ncas-card">
+<h3>2. Robotics Internship, Neo Cybernetica</h3>
+<ul class="ncas-tags" aria-label="NASA areas supported"><li class="ncas-tag">Robotics Engineering</li><li class="ncas-tag">Science (rover robotics)</li></ul>
+<p class="label">What I did</p>
+<p>I worked on calibrating the vision system that lets the robot see and pick up parts accurately. I also helped improve the gripper geometry so it held parts more reliably. The work meant constantly going back and forth between CAD, physical testing, and sensor data. I worked under a robotics design engineer, so my work was held to professional standards.</p>
+<p class="label nasa">NASA alignment</p>
+<p>Robots in space can't wait on a person to fix every mistake, so accurate vision is what lets them act on their own. Gripping is a core problem for any robot that handles samples, tools, or hardware, like the rover arms that collect Mars samples<sup><a href="#ref6">6</a></sup>. This maps directly to NASA robotics engineering, where mechanical design and perception have to work together<sup><a href="#ref2">2</a>,<a href="#ref3">3</a></sup>. It also taught me that real robotics is mostly testing, measuring, and fixing.</p>
+</div>
+
+<div class="ncas-card">
+<h3>3. CycloidForge (Fusion 360 add-in)</h3>
+<ul class="ncas-tags" aria-label="NASA areas supported"><li class="ncas-tag">Mechanical Design</li><li class="ncas-tag">Research and Technology</li></ul>
+<p class="label">What I did</p>
+<p>I wrote CycloidForge, a Fusion 360 add-in that automatically generates 3D-printable cycloidal gearboxes from a few inputs. I built it because designing cycloidal profiles by hand was slow and easy to mess up. I used it to make the 29:1 gearbox in my SCARS arm, and I'm releasing it so other builders can use it. It combined gear geometry, programming, and testing on real hardware.</p>
+<p class="label nasa">NASA alignment</p>
+<p>Space robots need compact, strong gearboxes because every gram and every inch counts. Automating design work is how engineering teams move faster without adding mistakes, which matters for NASA's Research and Technology work<sup><a href="#ref1">1</a></sup>. The project shows I can spot a problem in my own workflow and build a tool to fix it. It's also a step toward designing the actuators that robotic systems run on.</p>
+</div>
+</section>
+
+<section id="pathway">
+<h2><span class="n">04</span>NASA Career Pathway Alignment</h2>
+<p>O*NET lists Robotics Engineer as a career that designs, builds, and tests robotic systems and usually requires a bachelor's degree in engineering<sup><a href="#ref2">2</a></sup>. At NASA that's a robotics or mechanical engineer working on robotic systems<sup><a href="#ref3">3</a></sup>, and the leadership version is a project lead or chief engineer. My path there:</p>
+<ul class="ncas-path">
+  <li><strong>Now:</strong> MassBay coursework (Calculus I to III, Statics, Dynamics, Strength of Materials, CAD, Engineering Computation) plus my own robots and my internship.</li>
+  <li><strong>Next:</strong> finish my A.S. in May 2027, transfer into a mechanical engineering bachelor's, and go deeper into controls, electronics, FEA, and designing hardware that survives space.</li>
+  <li><strong>Then:</strong> internships at NASA or a robotics company. I learn best hands-on, and I'd rather get thrown into a hard problem and figure my way out.</li>
+  <li><strong>Long term:</strong> lead robotics programs and start my own robotics company, building the machines for Artemis and a permanent presence on the Moon<sup><a href="#ref1">1</a>,<a href="#ref5">5</a></sup>.</li>
+</ul>
+<p>Through the NCAS modules<sup><a href="#ref4">4</a></sup> I also learned how much NASA depends on technicians and commercial partners. That's another reason I want to build a company: NASA can't do it alone, and neither can I.</p>
+</section>
+
+<section class="ncas-resume" id="resume">
+<h2><span class="n">05</span>Resume</h2>
+<p style="margin:0"><strong>Phillip Castro</strong> &middot; Watertown, MA &middot; <a href="mailto:phillipcastro0@gmail.com">phillipcastro0@gmail.com</a> &middot; <a href="https://ppmmcc.dev">ppmmcc.dev</a> &middot; <a href="https://www.linkedin.com/in/ppmmcc">LinkedIn</a></p>
+
+<h3>Education</h3>
+<div class="row"><span>MassBay Community College, A.S. Engineering Science</span><span>Expected May 2027</span></div>
+<ul>
+  <li>Dean's List, Spring 2026. Transferring to a B.S. in Mechanical Engineering.</li>
+  <li>Coursework: Calculus I to III, Statics, Dynamics, Strength of Materials, Engineering Design with CAD, Engineering Physics I and II, Engineering Computation (MATLAB), Intro to Coding</li>
+</ul>
+
+<h3>Certification</h3>
+<ul><li>Certified SolidWorks Associate (CSWA), perfect score</li></ul>
+
+<h3>Experience</h3>
+<div class="row"><span>Robotics Intern, Neo Cybernetica</span><span></span></div>
+<ul>
+  <li>Calibrated vision systems for robotic manipulation</li>
+  <li>Improved gripper geometry for more reliable grasping</li>
+</ul>
+<div class="row"><span>Freelance CAD and Prototyping</span><span>Ongoing</span></div>
+<ul><li>CAD design, prototyping, and fabrication for clients</li></ul>
+<div class="row"><span>Founder, RSC (auto detailing)</span><span>Started during gap year</span></div>
+<ul><li>Started and ran my own detailing business</li></ul>
+<div class="row"><span>Security Officer, Securitas</span><span>Current</span></div>
+<ul><li>Site security while attending school full time</li></ul>
+
+<h3>Projects</h3>
+<ul>
+  <li><strong>SCARS robotic arm:</strong> ROS 2, MoveIt 2, micro-ROS, custom 29:1 cycloidal drive, tip camera</li>
+  <li><strong>CycloidForge:</strong> Fusion 360 add-in that generates printable cycloidal gearboxes</li>
+  <li><strong>TTRADYY:</strong> AI news ranking platform for futures traders</li>
+  <li><strong>Backtesting platform:</strong> mass-tests trading strategies on historical data with local AI</li>
+</ul>
+
+<h3>Skills</h3>
+<p style="margin:0">SolidWorks, Fusion 360, ROS 2, MoveIt 2, Gazebo, computer vision, Python, MATLAB, CNC machining, welding, wiring harnesses, embedded electronics</p>
+</section>
+
+<section class="ncas-refs-section" id="references">
+<h2><span class="n">06</span>References</h2>
+<ol class="ncas-refs">
+  <li id="ref1">NASA. "NASA Directorates." <a href="https://www.nasa.gov/directorates/">https://www.nasa.gov/directorates/</a></li>
+  <li id="ref2">O*NET OnLine. "Robotics Engineers (17-2199.08)." <a href="https://www.onetonline.org/link/summary/17-2199.08">https://www.onetonline.org/link/summary/17-2199.08</a></li>
+  <li id="ref3">NASA. "Careers." <a href="https://www.nasa.gov/careers/">https://www.nasa.gov/careers/</a></li>
+  <li id="ref4">NCAS Student Challenge 2026&ndash;27. Module 1: Overview of NASA; Module 2: Careers at NASA; Module 3: Career Exploration and Alignment. ICS LMS.</li>
+  <li id="ref5">NASA. "Artemis." <a href="https://www.nasa.gov/humans-in-space/artemis/">https://www.nasa.gov/humans-in-space/artemis/</a></li>
+  <li id="ref6">NASA Science. "Mars 2020: Perseverance Rover." <a href="https://science.nasa.gov/mission/mars-2020-perseverance/">https://science.nasa.gov/mission/mars-2020-perseverance/</a></li>
+</ol>
+<p class="note">AI use disclosure: I used Claude (Anthropic) to help organize and draft the written sections from my own notes and experience. All projects, technical work, and experiences are my own.</p>
+</section>
+
+    </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <p class="footer-mark">Building hardware for a Type&nbsp;I civilization.</p>
+                <nav class="footer-links" aria-label="Footer">
+                    <a href="projects.html">Projects</a>
+                    <a href="concepts.html">Concepts</a>
+                    <a href="about.html">About</a>
+                    <a href="vision.html">Vision</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="/assets/PhillipCastro_Resume.pdf" target="_blank" rel="noopener noreferrer">Résumé ↗</a>
+                </nav>
+            </div>
+            <div class="footer-base">
+                <span>© <span data-year>2026</span> Phillip Castro</span>
+                <span>Boston, MA</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/js/main.js" defer></script>
+</body>
+</html>
