@@ -116,6 +116,7 @@
         fetchOne(slug).then(function (p) {
             if (!p) { root.innerHTML = notFound(); return; }
             document.title = p.title + ' — Phillip Castro';
+            if (window.clarity) { window.clarity('set', 'project', p.slug || slug); }
             setMeta('description', p.summary || p.subtitle || p.title);
             root.innerHTML = detailHtml(p);
             reveal(root.querySelectorAll('[data-reveal]'));
