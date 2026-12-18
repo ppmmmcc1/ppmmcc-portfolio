@@ -834,6 +834,29 @@ body.menu-open .menu-toggle span:nth-child(3) { transform: translateY(-6.5px) ro
 .footer-base { margin-top: var(--s8); display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--s4); font-family: var(--font-mono); font-size: 0.66rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
 
 /* ----------------------------------------------------------------- *
+ * Cookie consent banner (js/consent.js)
+ * ----------------------------------------------------------------- */
+.consent-banner {
+    position: fixed; z-index: 150;
+    left: var(--gutter); right: var(--gutter); bottom: var(--s4);
+    max-width: 720px; margin-inline: auto;
+    display: flex; flex-wrap: wrap; align-items: center; gap: var(--s4) var(--s5);
+    padding: var(--s5);
+    background: var(--base); color: var(--ink);
+    border: 1px solid var(--ink); border-radius: var(--radius);
+    box-shadow: 0 12px 32px rgba(14, 15, 17, 0.14);
+}
+.consent-text { flex: 1 1 320px; font-size: 0.9rem; line-height: 1.5; color: var(--ink-soft); }
+.consent-text a { color: var(--ink); text-decoration: underline; text-underline-offset: 2px; }
+.consent-actions { display: flex; gap: var(--s3); flex-wrap: wrap; }
+.consent-settings {
+    font: inherit; letter-spacing: inherit; text-transform: inherit; color: inherit;
+    background: none; border: 0; padding: 0; cursor: pointer;
+    transition: color var(--dur) var(--ease-out);
+}
+.consent-settings:hover { color: var(--ink); }
+
+/* ----------------------------------------------------------------- *
  * Reveal animation base (GSAP drives the rest; safe without JS)
  * ----------------------------------------------------------------- */
 [data-reveal] { will-change: transform, opacity; }
